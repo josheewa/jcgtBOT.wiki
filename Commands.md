@@ -1,5 +1,7 @@
-`&help` - Returns the link to this wiki
+`&commands` - Returns the link to this wiki.
 
-`&hello` - <reply> Hello there!
+`&hello` - Hello there, <user>!
 
-More to come!
+`&boo` - That is NOT nice!
+
+And there is more to come!
