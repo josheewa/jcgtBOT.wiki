@@ -1,6 +1,6 @@
 `&commands` - Returns the link to this wiki.
 
-`&hello` - Hello there, <user>!
+`&hello` - Hello there, [user]!
 
 `&boo` - That is NOT nice!
 
