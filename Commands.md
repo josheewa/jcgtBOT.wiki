@@ -12,5 +12,6 @@
 
 `&history` - 'jcgtBOT was created by jcgter (jcgter777) on 6/5/2018.'
 
+`&slap [target]` - '***jcgtBOT slaps [target]!'
 
-And there is more to come!
+And there is more to come! (I have two private commands, not going to share..., but it's not like anyone else could use them...)
