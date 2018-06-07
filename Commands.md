@@ -10,8 +10,10 @@
 
 `&creator` - 'jcgtBOT was made by jcgter and was based off of LAXBOT by LAX18.'
 
-`&history` - 'jcgtBOT was created by jcgter (jcgter777) on 6/5/2018.'
+`&history` - 'jcgtBOT was created by jcgter (jcgter777) on 6/5/2018. Major update on 6/6/2018. '
 
-`&slap [target]` - '***jcgtBOT slaps [target]!'
+`&slap [target]` - '***jcgtBOT slaps [target] with a resounding "SMACK"!'
+
+`
 
 And there is more to come! (I have two private commands, not going to share..., but it's not like anyone else could use them...)
