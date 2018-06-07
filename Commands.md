@@ -16,4 +16,4 @@
 
 `
 
-And there is more to come! (I have two private commands, not going to share..., but it's not like anyone else could use them...)
+And there is more to come! (I have a few admin commands, not going to share..., but it's not like anyone else could use them...)
